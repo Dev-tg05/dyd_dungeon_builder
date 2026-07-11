@@ -1,0 +1,18 @@
+[gd_scene load_steps=3 format=3 uid="uid://b7xwfo67o8fi8"]
+
+[ext_resource type="TileSet" uid="uid://clae0bgc2he7w" path="res://scenes/tile_sets/floors.tres" id="1_0xm2m"]
+[ext_resource type="PackedScene" uid="uid://y7208j5i26iw" path="res://scenes/item_select.tscn" id="1_ig7tw"]
+
+[node name="main" type="Node2D"]
+
+[node name="level" type="Node2D" parent="."]
+
+[node name="layer4_floor" type="TileMapLayer" parent="level"]
+tile_set = ExtResource("1_0xm2m")
+
+[node name="item_select" parent="." instance=ExtResource("1_ig7tw")]
+
+[node name="cam_container" type="Node2D" parent="."]
+
+[node name="Camera2D" type="Camera2D" parent="cam_container"]
+position = Vector2(320, 160)

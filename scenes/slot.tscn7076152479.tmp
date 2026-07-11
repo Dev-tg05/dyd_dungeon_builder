@@ -1,0 +1,25 @@
+[gd_scene load_steps=4 format=3 uid="uid://by0onrrmx6psk"]
+
+[ext_resource type="Script" uid="uid://t31oluf1ajp4" path="res://scenes/slot.gd" id="1_4v6ba"]
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_4v6ba"]
+bg_color = Color(0.593038, 0.590447, 0.611694, 1)
+
+[sub_resource type="Theme" id="Theme_ic0fu"]
+Button/styles/pressed = SubResource("StyleBoxFlat_4v6ba")
+
+[node name="slot" type="Button"]
+custom_minimum_size = Vector2(40, 40)
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_right = -600.0
+offset_bottom = -280.0
+grow_horizontal = 2
+grow_vertical = 2
+theme = SubResource("Theme_ic0fu")
+script = ExtResource("1_4v6ba")
+
+[node name="Sprite2D" type="Sprite2D" parent="."]
+position = Vector2(20, 20)
+scale = Vector2(2, 2)

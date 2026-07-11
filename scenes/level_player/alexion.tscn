@@ -1,0 +1,115 @@
+[gd_scene load_steps=15 format=3 uid="uid://blqqlaalbktdw"]
+
+[ext_resource type="Texture2D" uid="uid://p6m4hr4kbl8x" path="res://assets/characters/alexion/alexion.png" id="1_83mqv"]
+[ext_resource type="Script" uid="uid://dsm84exv8q0kk" path="res://scenes/level_player/alexion.gd" id="1_nmwep"]
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_58tbf"]
+atlas = ExtResource("1_83mqv")
+region = Rect2(64, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_cabxs"]
+atlas = ExtResource("1_83mqv")
+region = Rect2(64, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_2dolx"]
+atlas = ExtResource("1_83mqv")
+region = Rect2(0, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_1osuk"]
+atlas = ExtResource("1_83mqv")
+region = Rect2(16, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_tqbry"]
+atlas = ExtResource("1_83mqv")
+region = Rect2(32, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_l501l"]
+atlas = ExtResource("1_83mqv")
+region = Rect2(48, 16, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_an8n6"]
+atlas = ExtResource("1_83mqv")
+region = Rect2(0, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_vkv7q"]
+atlas = ExtResource("1_83mqv")
+region = Rect2(16, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_fhug0"]
+atlas = ExtResource("1_83mqv")
+region = Rect2(32, 0, 16, 16)
+
+[sub_resource type="AtlasTexture" id="AtlasTexture_6uojo"]
+atlas = ExtResource("1_83mqv")
+region = Rect2(48, 0, 16, 16)
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_nmwep"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_58tbf")
+}],
+"loop": false,
+"name": &"idle_left",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_cabxs")
+}],
+"loop": false,
+"name": &"idle_right",
+"speed": 5.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_2dolx")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_1osuk")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_tqbry")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_l501l")
+}],
+"loop": true,
+"name": &"walk_left",
+"speed": 8.0
+}, {
+"frames": [{
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_an8n6")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_vkv7q")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_fhug0")
+}, {
+"duration": 1.0,
+"texture": SubResource("AtlasTexture_6uojo")
+}],
+"loop": true,
+"name": &"walk_right",
+"speed": 8.0
+}]
+
+[sub_resource type="CapsuleShape2D" id="CapsuleShape2D_nmwep"]
+radius = 1.0
+height = 12.0
+
+[node name="alexion" type="CharacterBody2D"]
+y_sort_enabled = true
+collision_layer = 2
+script = ExtResource("1_nmwep")
+
+[node name="alexion_sprites" type="AnimatedSprite2D" parent="."]
+position = Vector2(0, -7)
+sprite_frames = SubResource("SpriteFrames_nmwep")
+animation = &"walk_right"
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="."]
+rotation = -1.57079
+shape = SubResource("CapsuleShape2D_nmwep")

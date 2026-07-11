@@ -1,0 +1,47 @@
+[gd_scene load_steps=2 format=3 uid="uid://bysmjgeey4bb4"]
+
+[ext_resource type="Script" uid="uid://bvyndvrst3hqq" path="res://scenes/main_menu/main_menu_scene.gd" id="1_ocixh"]
+
+[node name="main_manu_scene" type="Node2D"]
+script = ExtResource("1_ocixh")
+
+[node name="CanvasLayer" type="CanvasLayer" parent="."]
+
+[node name="VBoxContainer" type="VBoxContainer" parent="CanvasLayer"]
+offset_left = 271.0
+offset_top = 127.0
+offset_right = 369.0
+offset_bottom = 193.0
+grow_horizontal = 2
+grow_vertical = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="btn_play_map" type="Button" parent="CanvasLayer/VBoxContainer"]
+layout_mode = 2
+text = "Play map"
+
+[node name="btn_create_map" type="Button" parent="CanvasLayer/VBoxContainer"]
+layout_mode = 2
+text = "Create map"
+
+[node name="btn_quit" type="Button" parent="CanvasLayer/VBoxContainer"]
+layout_mode = 2
+text = "Quit"
+
+[node name="fd_open_map" type="FileDialog" parent="CanvasLayer"]
+auto_translate_mode = 1
+title = "Open a File"
+initial_position = 1
+size = Vector2i(350, 220)
+max_size = Vector2i(350, 220)
+content_scale_mode = 2
+content_scale_aspect = 1
+content_scale_factor = 0.5
+ok_button_text = "Open"
+file_mode = 0
+access = 2
+root_subfolder = "C:/Users"
+use_native_dialog = true
+
+[connection signal="file_selected" from="CanvasLayer/fd_open_map" to="." method="_on_fd_open_map_file_selected"]

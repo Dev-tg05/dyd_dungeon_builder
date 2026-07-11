@@ -1,0 +1,36 @@
+[gd_scene load_steps=2 format=3 uid="uid://y7208j5i26iw"]
+
+[ext_resource type="Script" uid="uid://bqgjsn63c4brm" path="res://scenes/floor.gd" id="1_8v353"]
+
+[node name="item_select" type="CanvasLayer"]
+
+[node name="TabContainer" type="TabContainer" parent="."]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -215.0
+offset_right = 85.0
+offset_bottom = 420.0
+grow_horizontal = 0
+scale = Vector2(0.7, 0.7)
+theme_override_font_sizes/font_size = 15
+current_tab = 0
+
+[node name="Floor" type="TabBar" parent="TabContainer"]
+layout_mode = 2
+script = ExtResource("1_8v353")
+metadata/_tab_index = 0
+
+[node name="GridContainer" type="GridContainer" parent="TabContainer/Floor"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 11.0
+offset_top = 15.0
+offset_right = -12.0
+offset_bottom = -15.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 6

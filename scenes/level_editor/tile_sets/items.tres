@@ -1,0 +1,170 @@
+[gd_resource type="TileSet" load_steps=39 format=3 uid="uid://s53umdarbna7"]
+
+[ext_resource type="Texture2D" uid="uid://cn08d2s35aiur" path="res://assets/tiles/item/alchemy_table.png" id="1_4tjb6"]
+[ext_resource type="Texture2D" uid="uid://xdksbyhr7yfh" path="res://assets/tiles/item/barrel.png" id="2_5uwui"]
+[ext_resource type="Texture2D" uid="uid://ngwoqcmv57mi" path="res://assets/tiles/item/parchment.png" id="3_7ss1s"]
+[ext_resource type="Texture2D" uid="uid://6ryu6qy5jm2u" path="res://assets/tiles/item/racks.png" id="4_odjft"]
+[ext_resource type="Texture2D" uid="uid://cqmg3c8koxu3u" path="res://assets/tiles/item/scattered_bones.png" id="5_54k63"]
+[ext_resource type="Texture2D" uid="uid://b85mkpfnuoo4q" path="res://assets/tiles/item/scattered_books.png" id="6_l48fe"]
+[ext_resource type="Texture2D" uid="uid://cj2cccjrvgdi2" path="res://assets/tiles/item/stuck_sword.png" id="7_xguvd"]
+[ext_resource type="Texture2D" uid="uid://cgqa8yls53sc3" path="res://assets/tiles/item/summoning_circle.png" id="8_c60ny"]
+[ext_resource type="Texture2D" uid="uid://bmjrxq4uou23w" path="res://assets/tiles/item/throne.png" id="9_p0vre"]
+[ext_resource type="Texture2D" uid="uid://mytowe0ncaq7" path="res://assets/tiles/item/torch_off.png" id="10_adlc6"]
+[ext_resource type="Texture2D" uid="uid://dcnebcu6hdtke" path="res://assets/tiles/item/torch_on.png" id="11_gysqp"]
+[ext_resource type="Texture2D" uid="uid://dx4howtepyhbv" path="res://assets/tiles/item/totem.png" id="12_7un3x"]
+[ext_resource type="Texture2D" uid="uid://fi0ldc4lkc4v" path="res://assets/tiles/item/broken_statue.png" id="13_nocf8"]
+[ext_resource type="Texture2D" uid="uid://bn51r4lv1sw3h" path="res://assets/tiles/item/bubbling_cauldron.png" id="14_dqh8i"]
+[ext_resource type="Texture2D" uid="uid://ufauy7n3wm6l" path="res://assets/tiles/item/chest.png" id="15_7ilre"]
+[ext_resource type="Texture2D" uid="uid://d06io4dc008wk" path="res://assets/tiles/item/coins_bag.png" id="16_kwlss"]
+[ext_resource type="Texture2D" uid="uid://gn3plkgl61gd" path="res://assets/tiles/item/decorative_armor.png" id="17_50y4p"]
+[ext_resource type="Texture2D" uid="uid://dlu5liklmbrv6" path="res://assets/tiles/item/fountain.png" id="18_pj76i"]
+[ext_resource type="Texture2D" uid="uid://86k6k3gnvi6p" path="res://assets/tiles/item/hourglass.png" id="19_ltayl"]
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_dg77c"]
+texture = ExtResource("1_4tjb6")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -4, 6, -4, 6, 6, -6, 6)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ycdy4"]
+texture = ExtResource("2_5uwui")
+0:0/0 = 0
+0:0/0/y_sort_origin = -2
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-5, 5, 5, 5, 5, 0, -5, 0)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ryguw"]
+texture = ExtResource("3_7ss1s")
+0:0/0 = 0
+0:0/0/z_index = -1
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_d13ii"]
+texture = ExtResource("4_odjft")
+0:0/0 = 0
+1:0/0 = 0
+0:1/0 = 0
+1:1/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_seu75"]
+texture = ExtResource("5_54k63")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_htxhm"]
+texture = ExtResource("6_l48fe")
+0:0/0 = 0
+0:0/0/z_index = -1
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_jq2sk"]
+texture = ExtResource("7_xguvd")
+0:0/0 = 0
+0:0/0/y_sort_origin = -1
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4, 6, -4, 2, 4, 2, 4, 6)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_4k2k6"]
+texture = ExtResource("8_c60ny")
+0:0/0 = 0
+0:0/0/z_index = -1
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_0rl1p"]
+texture = ExtResource("9_p0vre")
+0:0/0 = 0
+0:0/0/y_sort_origin = 2
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, 8, 6, 8, 6, 2, -6, 2)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_ok6jj"]
+texture = ExtResource("10_adlc6")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_facbu"]
+texture = ExtResource("11_gysqp")
+0:0/animation_columns = 1
+0:0/animation_frame_0/duration = 0.1
+0:0/animation_frame_1/duration = 0.1
+0:0/animation_frame_2/duration = 0.1
+0:0/animation_frame_3/duration = 0.1
+0:0/animation_frame_4/duration = 0.1
+0:0/animation_frame_5/duration = 0.1
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_lswn8"]
+texture = ExtResource("12_7un3x")
+0:0/0 = 0
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_w48qg"]
+texture = ExtResource("13_nocf8")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 0, 8, 0, 8, 8, -8, 8)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_vivmo"]
+texture = ExtResource("14_dqh8i")
+0:0/animation_columns = 1
+0:0/animation_frame_0/duration = 0.1
+0:0/animation_frame_1/duration = 0.1
+0:0/animation_frame_2/duration = 0.1
+0:0/animation_frame_3/duration = 0.1
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, 7, -6, 1, 6, 1, 6, 7)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_074og"]
+texture = ExtResource("15_7ilre")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, 6, 6, 6, 6, 0, -6, 0)
+1:0/0 = 0
+1:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, 6, 6, 6, 6, 0, -6, 0)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_cegan"]
+texture = ExtResource("16_kwlss")
+0:0/0 = 0
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-2, -6, 2, -6, 6, -2, 6, 2, 2, 6, -2, 6, -6, 2, -6, -2)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_82xsv"]
+texture = ExtResource("17_50y4p")
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(0, 10)
+0:0/0/y_sort_origin = -5
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-6, -2, -6, -6, 6, -6, 6, -2)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_getpj"]
+texture = ExtResource("18_pj76i")
+texture_region_size = Vector2i(32, 32)
+0:0/animation_columns = 1
+0:0/animation_frame_0/duration = 0.1
+0:0/animation_frame_1/duration = 0.1
+0:0/animation_frame_2/duration = 0.1
+0:0/animation_frame_3/duration = 0.1
+0:0/animation_frame_4/duration = 0.1
+0:0/0 = 0
+0:0/0/texture_origin = Vector2i(-8, -8)
+0:0/0/y_sort_origin = 14
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-8, 22, 24, 22, 24, 6, -8, 6)
+
+[sub_resource type="TileSetAtlasSource" id="TileSetAtlasSource_2cqfq"]
+texture = ExtResource("19_ltayl")
+0:0/animation_columns = 1
+0:0/animation_frame_0/duration = 0.3
+0:0/animation_frame_1/duration = 0.3
+0:0/animation_frame_2/duration = 0.3
+0:0/animation_frame_3/duration = 0.3
+0:0/0 = 0
+0:0/0/y_sort_origin = -4
+0:0/0/physics_layer_0/polygon_0/points = PackedVector2Array(-4, 0, -4, 4, 4, 4, 4, 0)
+
+[resource]
+physics_layer_0/collision_layer = 1
+sources/0 = SubResource("TileSetAtlasSource_dg77c")
+sources/1 = SubResource("TileSetAtlasSource_ycdy4")
+sources/2 = SubResource("TileSetAtlasSource_w48qg")
+sources/3 = SubResource("TileSetAtlasSource_vivmo")
+sources/4 = SubResource("TileSetAtlasSource_074og")
+sources/5 = SubResource("TileSetAtlasSource_cegan")
+sources/6 = SubResource("TileSetAtlasSource_82xsv")
+sources/8 = SubResource("TileSetAtlasSource_getpj")
+sources/9 = SubResource("TileSetAtlasSource_2cqfq")
+sources/10 = SubResource("TileSetAtlasSource_ryguw")
+sources/11 = SubResource("TileSetAtlasSource_d13ii")
+sources/12 = SubResource("TileSetAtlasSource_seu75")
+sources/13 = SubResource("TileSetAtlasSource_htxhm")
+sources/14 = SubResource("TileSetAtlasSource_jq2sk")
+sources/15 = SubResource("TileSetAtlasSource_4k2k6")
+sources/16 = SubResource("TileSetAtlasSource_0rl1p")
+sources/17 = SubResource("TileSetAtlasSource_ok6jj")
+sources/18 = SubResource("TileSetAtlasSource_facbu")
+sources/19 = SubResource("TileSetAtlasSource_lswn8")

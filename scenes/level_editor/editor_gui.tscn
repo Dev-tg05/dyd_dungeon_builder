@@ -1,0 +1,186 @@
+[gd_scene load_steps=7 format=3 uid="uid://y7208j5i26iw"]
+
+[ext_resource type="Script" uid="uid://bj2coim1gbjuy" path="res://scenes/level_editor/editor_gui.gd" id="1_3k1io"]
+[ext_resource type="Script" uid="uid://bqgjsn63c4brm" path="res://scenes/level_editor/layers/floor.gd" id="1_8v353"]
+[ext_resource type="Texture2D" uid="uid://crlg1vn3qy685" path="res://assets/ui/three_lines.png" id="1_iv8ux"]
+[ext_resource type="Script" uid="uid://5mganbigag80" path="res://scenes/level_editor/layers/overlays.gd" id="2_ouv8v"]
+[ext_resource type="Script" uid="uid://b6bdbflv3kjwx" path="res://scenes/level_editor/layers/items.gd" id="3_qcngi"]
+[ext_resource type="Script" uid="uid://cs7y0od4wr8m4" path="res://scenes/level_editor/layers/walls.gd" id="4_m5fxh"]
+
+[node name="editor_gui" type="CanvasLayer"]
+script = ExtResource("1_3k1io")
+
+[node name="TabContainer" type="TabContainer" parent="."]
+anchors_preset = 1
+anchor_left = 1.0
+anchor_right = 1.0
+offset_left = -215.0
+offset_right = 85.0
+offset_bottom = 420.0
+grow_horizontal = 0
+scale = Vector2(0.7, 0.7)
+theme_override_font_sizes/font_size = 15
+current_tab = 0
+
+[node name="Floor" type="TabBar" parent="TabContainer"]
+layout_mode = 2
+script = ExtResource("1_8v353")
+metadata/_tab_index = 0
+
+[node name="GridContainer" type="GridContainer" parent="TabContainer/Floor"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 11.0
+offset_top = 15.0
+offset_right = -12.0
+offset_bottom = -15.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 6
+
+[node name="Overlays" type="TabBar" parent="TabContainer"]
+visible = false
+layout_mode = 2
+script = ExtResource("2_ouv8v")
+metadata/_tab_index = 1
+
+[node name="GridContainer" type="GridContainer" parent="TabContainer/Overlays"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 11.0
+offset_top = 15.0
+offset_right = -12.0
+offset_bottom = -15.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 6
+
+[node name="Items" type="TabBar" parent="TabContainer"]
+visible = false
+layout_mode = 2
+script = ExtResource("3_qcngi")
+metadata/_tab_index = 2
+
+[node name="GridContainer" type="GridContainer" parent="TabContainer/Items"]
+clip_contents = true
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 11.0
+offset_top = 15.0
+offset_right = -12.0
+offset_bottom = -15.0
+grow_horizontal = 2
+grow_vertical = 2
+columns = 6
+
+[node name="Walls" type="TabBar" parent="TabContainer"]
+visible = false
+layout_mode = 2
+script = ExtResource("4_m5fxh")
+metadata/_tab_index = 3
+
+[node name="ScrollContainer" type="ScrollContainer" parent="TabContainer/Walls"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 11.0
+offset_top = 15.0
+offset_right = -12.0
+offset_bottom = -15.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="GridContainer" type="GridContainer" parent="TabContainer/Walls/ScrollContainer"]
+clip_contents = true
+layout_mode = 2
+columns = 6
+
+[node name="pause_btn" type="Button" parent="."]
+offset_left = 6.0
+offset_top = 6.0
+offset_right = 37.0
+offset_bottom = 37.0
+
+[node name="TextureRect" type="TextureRect" parent="pause_btn"]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+offset_left = 3.0
+offset_top = 3.0
+offset_right = -3.0
+offset_bottom = -3.0
+grow_horizontal = 2
+grow_vertical = 2
+texture = ExtResource("1_iv8ux")
+
+[node name="pause" type="PanelContainer" parent="."]
+visible = false
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+
+[node name="VBoxContainer" type="VBoxContainer" parent="pause"]
+layout_mode = 2
+size_flags_horizontal = 4
+size_flags_vertical = 4
+
+[node name="btn_back" type="Button" parent="pause/VBoxContainer"]
+layout_mode = 2
+text = "Resume"
+
+[node name="btn_save" type="Button" parent="pause/VBoxContainer"]
+layout_mode = 2
+text = "Save"
+
+[node name="btn_save_as" type="Button" parent="pause/VBoxContainer"]
+layout_mode = 2
+text = "Save as"
+
+[node name="btn_import" type="Button" parent="pause/VBoxContainer"]
+layout_mode = 2
+text = "Import"
+
+[node name="btn_back_to_menu" type="Button" parent="pause/VBoxContainer"]
+layout_mode = 2
+text = "Back to menu"
+
+[node name="fd_export" type="FileDialog" parent="pause"]
+initial_position = 1
+size = Vector2i(350, 220)
+max_size = Vector2i(350, 220)
+content_scale_mode = 2
+content_scale_aspect = 1
+content_scale_factor = 0.5
+access = 2
+root_subfolder = "C:/Users"
+use_native_dialog = true
+
+[node name="fd_import" type="FileDialog" parent="pause"]
+auto_translate_mode = 1
+title = "Open a File"
+initial_position = 1
+size = Vector2i(350, 220)
+max_size = Vector2i(350, 220)
+content_scale_mode = 2
+content_scale_aspect = 1
+content_scale_factor = 0.5
+ok_button_text = "Open"
+file_mode = 0
+access = 2
+root_subfolder = "C:/Users"
+use_native_dialog = true
+
+[connection signal="file_selected" from="pause/fd_export" to="." method="_on_fd_export_file_selected"]
+[connection signal="file_selected" from="pause/fd_import" to="." method="_on_fd_import_file_selected"]

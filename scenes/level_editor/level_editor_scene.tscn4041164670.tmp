@@ -1,0 +1,47 @@
+[gd_scene load_steps=11 format=3 uid="uid://b7xwfo67o8fi8"]
+
+[ext_resource type="TileSet" uid="uid://bwbr6ojwiexfy" path="res://scenes/level_editor/tile_sets/walls.tres" id="1_15fkx"]
+[ext_resource type="Script" uid="uid://df1k4mj88ij2" path="res://layer_1_walls.gd" id="2_ktb8v"]
+[ext_resource type="TileSet" uid="uid://s53umdarbna7" path="res://scenes/level_editor/tile_sets/items.tres" id="3_ptfu5"]
+[ext_resource type="Script" uid="uid://bxdcj5ubsd4j7" path="res://layer_2_items.gd" id="4_v3b5m"]
+[ext_resource type="TileSet" uid="uid://cw5sjxh5io1qi" path="res://scenes/level_editor/tile_sets/overlays.tres" id="5_3vpl2"]
+[ext_resource type="Script" uid="uid://roj34x2d17tb" path="res://layer_3_overlays.gd" id="6_036h4"]
+[ext_resource type="TileSet" uid="uid://clae0bgc2he7w" path="res://scenes/level_editor/tile_sets/floors.tres" id="7_8nwui"]
+[ext_resource type="Script" uid="uid://dcvowh787kr3i" path="res://layer_4_floor.gd" id="8_eylqq"]
+[ext_resource type="PackedScene" uid="uid://y7208j5i26iw" path="res://scenes/level_editor/editor_gui.tscn" id="9_2x7o5"]
+[ext_resource type="Script" uid="uid://c3rpxjlmf81ih" path="res://cam_container.gd" id="10_mthcv"]
+
+[node name="level_editor_scene" type="Node2D"]
+
+[node name="level" type="Node2D" parent="."]
+
+[node name="layer1_walls" type="TileMap" parent="level"]
+tile_set = ExtResource("1_15fkx")
+format = 2
+layer_0/z_index = 3
+script = ExtResource("2_ktb8v")
+
+[node name="layer2_items" type="TileMap" parent="level"]
+tile_set = ExtResource("3_ptfu5")
+format = 2
+layer_0/z_index = 2
+script = ExtResource("4_v3b5m")
+
+[node name="layer3_overlays" type="TileMap" parent="level"]
+tile_set = ExtResource("5_3vpl2")
+format = 2
+layer_0/z_index = 1
+script = ExtResource("6_036h4")
+
+[node name="layer4_floor" type="TileMap" parent="level"]
+tile_set = ExtResource("7_8nwui")
+format = 2
+script = ExtResource("8_eylqq")
+
+[node name="editor_gui" parent="." instance=ExtResource("9_2x7o5")]
+
+[node name="cam_container" type="Node2D" parent="."]
+script = ExtResource("10_mthcv")
+
+[node name="Camera2D" type="Camera2D" parent="cam_container"]
+position = Vector2(320, 160)
